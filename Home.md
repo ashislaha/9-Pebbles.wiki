@@ -11,3 +11,5 @@ When you claim all pebbles from opposition then you will win the game.
 I added "Online" feature for simple conversation with online users. But for that, you have to login with your google account.
 Enjoy :-)
 
+Youtube Link : https://www.youtube.com/watch?v=h4ZnYwhbOHI
+
